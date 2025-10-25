@@ -1,0 +1,2 @@
+# fuzfy
+Simple HTTP-Fuzzer
